@@ -1,9 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Perfect — here’s a <strong>ready-to-submit Tech Journal write-up</strong> for your Champlain College <strong>SYS-350 Milestone 5.2 – More Automation with pyVmomi</strong> assignment.<br>
-It follows your program’s standard deliverable format: overview → code summary → demo results → reflection.<br>
-You can copy this directly into your GitHub Wiki, PDF, or Markdown submission folder (<code inline="">tech_journal/milestone5_2.md</code>).</p>
-<hr>
+<!--StartFragment--><html><head></head><body><
 <h1>🧭 Milestone 5.2 – More Automation with pyVmomi</h1>
 <p><strong>Course:</strong> SYS-350 Enterprise Virtualization<br>
 <strong>Author:</strong> Morgan Rees<br>
