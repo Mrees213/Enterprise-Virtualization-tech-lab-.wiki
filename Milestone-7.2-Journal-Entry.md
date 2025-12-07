@@ -632,4 +632,7 @@ If I had more time, I’d like to:
   * Running `sfc /scannow` or `DISM` checks inside a VM.
   * Doing quick connectivity tests (pings, `Test-NetConnection`).
 
-Overall, this milestone forced me to glue together a lot of separate pieces: Hyper-V storage, switches, checkpoints, and PowerShell scripting. I definitely ran into some frustrating errors with template paths and PowerShell Direct, but by the end I had a single script that defines eight reusable functions—and that’s something I can build on for future labs or even a small home lab automation toolkit.
+Overall, this milestone forced me to glue together a lot of separate pieces: Hyper-V storage, switches, checkpoints, and PowerShell scripting. I definitely ran into some frustrating errors with template paths and PowerShell Direct, but by the end I had a single script that defines eight reusable functions—and that’s something I can build on for future labs or even a small home lab automation toolkit. 
+
+
+Link for video here: https://1drv.ms/v/c/ae23bdef29d7353b/IQDH1UT5QCTtTJ33XEzw4teRAR9uWC89oXi5yWcN-M9Q3LE?e=ousO2F
